@@ -1,0 +1,10 @@
+Round 1 candidates (judged: single clear view, causal mechanism, precise checkable invalidation, <=600 chars).
+Price anchor at writing (2026-12-06 ~00:30 UTC, CoinGecko + Coinbase agree): ETH $1,337 (-5.60% 24h), BTC $43,228-43,249 (-4.24% 24h). ETH leads the selloff, no bounce after breaking $1,400; BTC broke below $50,000 on Dec 4 and still grinds lower.
+1. Call $1,380 (mild bounce) - thesis "oversold bounce".
+   -> Weak: no mechanism for a bounce - nothing has stopped the selling, and "oversold" is not a flow.
+2. Call $1,300 (drift lower) - thesis "follow BTC down".
+   -> A view, but the mechanism is just correlation, and $1,300 is barely below spot - right by standing still.
+3. Call $1,280 (continued selloff) - thesis "ETH leads the selloff, down 5.6% vs BTC's 4.2%, with no bounce after breaking $1,400; momentum and liquidations are still feeding the drop while BTC grinds toward $43k". Invalidation: a daily close back above $1,400.
+   -> PICKED. One committed direction, a mechanism (relative underperformance + liquidation momentum + BTC lead), a target ~4% below spot, and an invalidation a reader can check exactly.
+4. Call $1,200 (capitulation) - thesis "panic accelerates".
+   -> Committed direction, but the target is a guess at panic with no level or flow behind it; argues fear, not a mechanism.
